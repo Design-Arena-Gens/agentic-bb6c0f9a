@@ -29,7 +29,6 @@ lerna-debug.log*
 pnpm-debug.log*
 
 # Package manager lock files
-package-lock.json
 yarn.lock
 pnpm-lock.yaml
 .pnpm-store/
@@ -883,7 +882,6 @@ venv.bak/
 *.json
 *.xml
 *.parquet
-data/
 datasets/
 
 # ===== CUSTOM PROJECT FILES =====
@@ -897,6 +895,13 @@ config/database.yml
 *.crt
 *.csr
 *.der
+
+# Allow essential configuration artifacts
+!package.json
+!package-lock.json
+!tsconfig.json
+!data/
+!data/**/*.*
 
 # Backup files
 *.bak
